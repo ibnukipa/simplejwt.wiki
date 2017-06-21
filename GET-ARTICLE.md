@@ -1,6 +1,8 @@
 ### ## RULE
 `url : http://localhost:2021/api/article/show`
 
+`token : token_from_login`
+
 `method : GET`
 
 
